@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dealer Evaluation</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header><h1>Dealer Evaluation</h1></header>
+  <main>
+    <section class="card controls">
+      <label for="product">Select a Product:</label>
+      <select id="product"><option value="">Loading products...</option></select>
+      <button class="btn-primary" id="showDealers">Show Dealers</button>
+    </section>
+    <section class="card" id="dealersSection" hidden>
+      <h2>Available Dealers</h2><ul id="dealerList"></ul>
+    </section>
+    <section class="card" id="priceSection" hidden>
+      <h2>Price for Selected Dealer</h2><div id="singlePrice"></div>
+    </section>
+    <section class="card" id="allPricesSection" hidden>
+      <h2>All Dealers Prices</h2><table><thead><tr><th>Dealer</th><th>Price</th><th>Action</th></tr></thead><tbody id="allPrices"></tbody></table>
+    </section>
+    <p class="error" id="error" role="alert"></p>
+  </main>
+  <script>
+    // Replace these with your actual deployed Code Engine service URLs.
+    const productApi = "http://localhost:8080";
+    const dealerApi = "http://localhost:8081";
+  </script>
+  <script src="app.js"></script>
+</body>
+</html>
